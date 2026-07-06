@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./scripts/allocate-address.sh --peek)",
+      "Bash(cat .vault-meta/address-counter.txt)",
+      "Bash(ls .vault-meta/)"
+    ]
+  }
+}
