@@ -111,3 +111,6 @@ _attachments/
 # PDF di grandi dimensioni: mantenuti solo in locale, non versionati (vedi ADR-005)
 .raw/*.pdf
 
+
+# Cache di Smart Connections (rigenerabile, non versionata)
+.smart-env/
